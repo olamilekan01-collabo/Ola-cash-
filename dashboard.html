@@ -4,31 +4,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OLA CASH Dashboard Preview</title>
+<title>OLA CASH | Dashboard Preview</title>
 <style>
-*{box-sizing:border-box;font-family:Arial,sans-serif}
-body{margin:0;background:#f1f4f9;color:#17243a;padding-bottom:30px}
+*{box-sizing:border-box;font-family:Arial,sans-serif;margin:0;padding:0}
+body{background:#f1f4f9;color:#17243a;padding-bottom:30px}
 header{background:linear-gradient(120deg,#071c3d,#087ac5);color:white;padding:22px 18px;border-radius:0 0 22px 22px}
 .top{display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:23px;font-weight:900}
-.profile{background:#ffffff20;padding:9px 12px;border-radius:20px;font-size:12px}
+.logo{font-size:24px;font-weight:900}
+.top a{color:white;text-decoration:none;border:1px solid #ffffff70;padding:9px 12px;border-radius:20px;font-size:12px}
 .welcome{margin-top:27px;font-size:14px;opacity:.85}
-.balance{font-size:32px;font-weight:bold;margin:10px 0}
-.tag{font-size:11px;background:#ffffff25;padding:6px 10px;border-radius:20px}
-main{max-width:700px;margin:auto;padding:18px}
+.balance{font-size:34px;font-weight:bold;margin:10px 0}
+.tag{font-size:11px;background:#ffffff25;padding:7px 10px;border-radius:20px}
+main{max-width:750px;margin:auto;padding:18px}
 .notice{background:#fff0c2;color:#664d03;padding:13px;border-radius:10px;font-size:12px;line-height:1.6;margin-bottom:18px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:white;padding:17px;border-radius:13px;margin-bottom:13px;box-shadow:0 3px 12px #00000008}
+.card{background:white;padding:18px;border-radius:14px;margin-bottom:13px;box-shadow:0 3px 12px #00000008}
 small{color:#8290a3;font-size:12px}
-h3{font-size:16px;margin:9px 0}
-.section{margin-top:24px}
-.section h2{font-size:18px;margin-bottom:13px}
+h3{font-size:17px;margin:10px 0}
+.section{margin-top:25px}
+.section-title{font-size:19px;margin-bottom:14px}
 .menu{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.menu a{background:white;border-radius:12px;padding:17px;text-decoration:none;color:#087ac5;font-weight:bold;font-size:13px}
-.menu span{display:block;font-size:23px;margin-bottom:9px}
-.info{background:#eaf5ff;padding:13px;border-radius:9px;font-size:13px;line-height:1.6}
+.menu a{background:white;border-radius:13px;padding:18px;text-decoration:none;color:#087ac5;font-weight:bold;font-size:13px;box-shadow:0 3px 12px #00000008}
+.menu span{display:block;font-size:25px;margin-bottom:10px}
+.activity{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid #edf0f5;font-size:13px}
+.activity:last-child{border-bottom:none}
+.status{background:#e8f5ed;color:#277a46;padding:6px 9px;border-radius:20px;font-size:11px}
+.info{background:#eaf5ff;padding:14px;border-radius:9px;font-size:13px;line-height:1.7}
 .back{display:block;background:#087ac5;color:white;text-align:center;text-decoration:none;padding:14px;border-radius:9px;margin-top:20px}
 footer{text-align:center;color:#8995a5;font-size:12px;padding:20px}
+@media(max-width:370px){.logo{font-size:20px}.balance{font-size:29px}}
 </style>
 </head>
 <body>
@@ -36,12 +40,12 @@ footer{text-align:center;color:#8995a5;font-size:12px;padding:20px}
 <header>
 <div class="top">
 <div class="logo">OLA CASH</div>
-<div class="profile">DEMO PROFILE</div>
+<a href="index.html">Homepage</a>
 </div>
 
 <div class="welcome">Welcome to your dashboard</div>
 <div class="balance">₦0.00</div>
-<span class="tag">SAMPLE ACCOUNT BALANCE</span>
+<span class="tag">SAMPLE ACCOUNT BALANCE · DEMO</span>
 </header>
 
 <main>
@@ -50,6 +54,8 @@ footer{text-align:center;color:#8995a5;font-size:12px;padding:20px}
 DEMO PREVIEW — This is not a real user account.
 No deposits, withdrawals or financial transactions are available.
 </div>
+
+<div class="section-title">Account Overview</div>
 
 <div class="stats">
 <div class="card">
@@ -69,44 +75,56 @@ No deposits, withdrawals or financial transactions are available.
 
 <div class="card">
 <small>Account status</small>
-<h3>Demo</h3>
+<h3>Demo Preview</h3>
 </div>
 </div>
 
 <div class="section">
-<h2>Account Overview</h2>
+<div class="section-title">Profile Information</div>
+
 <div class="card">
 <small>Account name</small>
 <h3>Demo User</h3>
-<small>Account ID</small>
+
+<small>Account reference</small>
 <h3>DEMO-0000</h3>
+
+<small>Account type</small>
+<h3>Preview Account</h3>
 </div>
 </div>
 
 <div class="section">
-<h2>Quick Navigation</h2>
+<div class="section-title">Quick Navigation</div>
+
 <div class="menu">
 <a href="index.html"><span>⌂</span>Homepage</a>
 <a href="about.html"><span>ⓘ</span>About Us</a>
-<a href="contact.html"><span>✉</span>Contact</a>
-<a href="terms.html"><span>▤</span>Terms</a>
+<a href="contact.html"><span>✉</span>Contact Us</a>
+<a href="terms.html"><span>▤</span>Terms & Conditions</a>
 </div>
 </div>
 
 <div class="section">
-<h2>Account Activity</h2>
+<div class="section-title">Recent Activity</div>
+
 <div class="card">
-<p style="color:#8290a3;font-size:13px;line-height:1.6">
-No account activity is available in this demonstration.
+<div class="activity">
+<span>No sample transactions</span>
+<span class="status">DEMO</span>
+</div>
+
+<p style="color:#8290a3;font-size:12px;line-height:1.6;margin-top:12px">
+Your activity history will appear here in a future, properly authorised version of the platform.
 </p>
 </div>
 </div>
 
 <div class="info">
-This dashboard uses sample information to demonstrate the proposed interface.
+All balances, profile information and activity shown on this page are fictional demonstration data.
 </div>
 
-<a class="back" href="index.html">Back to Homepage</a>
+<a class="back" href="index.html">Return to Homepage</a>
 
 </main>
 
