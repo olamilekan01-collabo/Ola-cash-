@@ -4,14 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OLA CASH | Demo Preview</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#f2f5fa;color:#17243a;padding-bottom:80px}
+body{background:#f2f5fa;color:#17243a;padding-bottom:85px}
 .notice{background:#fff0c2;color:#664d03;padding:12px;text-align:center;font-size:12px;font-weight:bold}
 header{background:linear-gradient(120deg,#071c3d,#087ac5);color:white;padding:22px 18px;border-radius:0 0 22px 22px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:25px}
 .brand{font-size:25px;font-weight:900;letter-spacing:1px}
-.top a{color:white;text-decoration:none;border:1px solid #ffffff80;padding:9px 12px;border-radius:20px;font-size:13px}
+.top-links{display:flex;gap:7px;flex-wrap:wrap}
+.top a{color:white;text-decoration:none;border:1px solid #ffffff80;padding:9px 10px;border-radius:20px;font-size:12px}
 .welcome{font-size:14px;opacity:.85}
 .balance{font-size:32px;font-weight:bold;margin:10px 0}
 .demo-label{font-size:11px;background:#ffffff25;display:inline-block;padding:6px 10px;border-radius:20px}
@@ -31,26 +33,32 @@ main{padding:18px;max-width:700px;margin:auto}
 .plan{background:white;padding:17px;border-radius:14px;margin-bottom:12px;border:1px solid #e7edf5}
 .plan h3{color:#087ac5;margin-bottom:8px}
 .plan p{color:#718096;font-size:13px;margin:6px 0}
-.demo-btn{width:100%;background:#087ac5;color:white;border:none;padding:13px;border-radius:9px;margin-top:12px;font-weight:bold}
-.secondary{background:#e9f4fc;color:#087ac5}
 .links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:15px}
 .links a{background:white;padding:15px;border-radius:10px;text-decoration:none;color:#087ac5;font-size:13px;font-weight:bold}
 .nav{position:fixed;bottom:0;left:0;width:100%;display:flex;justify-content:space-around;background:white;padding:12px 4px;box-shadow:0 -3px 15px #00000010;z-index:10}
-.nav button{background:none;border:none;color:#8390a2;font-size:11px;padding:5px}
+.nav button{background:none;border:none;color:#8390a2;font-size:11px;padding:5px;cursor:pointer}
 .nav button.active{color:#087ac5;font-weight:bold}
 .nav strong{display:block;font-size:19px;margin-bottom:4px}
 footer{text-align:center;color:#8995a5;padding:25px 10px;font-size:12px}
+@media(max-width:390px){.brand{font-size:20px}.top a{font-size:11px;padding:8px}}
 </style>
 </head>
+
 <body>
 
-<div class="notice">DEMO PREVIEW — NO DEPOSITS OR WITHDRAWALS ARE ACCEPTED.</div>
+<div class="notice">
+DEMO PREVIEW — NO DEPOSITS OR WITHDRAWALS ARE ACCEPTED.
+</div>
 
 <header>
 <div class="top">
 <div class="brand">OLA CASH</div>
+<div class="top-links">
+<a href="dashboard.html">Dashboard</a>
 <a href="about.html">About Us</a>
 </div>
+</div>
+
 <div class="welcome">Welcome to OLA CASH</div>
 <div class="balance">₦0.00</div>
 <span class="demo-label">SAMPLE BALANCE · DEMO ONLY</span>
@@ -59,96 +67,202 @@ footer{text-align:center;color:#8995a5;padding:25px 10px;font-size:12px}
 <main>
 
 <section id="home" class="page active">
+
 <div class="stats">
-<div class="stat"><small>Sample deposits</small><h3>₦0.00</h3></div>
-<div class="stat"><small>Sample withdrawals</small><h3>₦0.00</h3></div>
-<div class="stat"><small>Sample referrals</small><h3>0</h3></div>
-<div class="stat"><small>Sample activity</small><h3>0</h3></div>
+<div class="stat">
+<small>Sample deposits</small>
+<h3>₦0.00</h3>
+</div>
+
+<div class="stat">
+<small>Sample withdrawals</small>
+<h3>₦0.00</h3>
+</div>
+
+<div class="stat">
+<small>Sample referrals</small>
+<h3>0</h3>
+</div>
+
+<div class="stat">
+<small>Sample activity</small>
+<h3>0</h3>
+</div>
 </div>
 
 <div class="section">
-<div class="section-title"><h2>Welcome</h2><span>Preview account</span></div>
-<div class="card"><p class="empty">Explore the proposed OLA CASH website design. No real financial activity takes place here.</p></div>
+<div class="section-title">
+<h2>Welcome</h2>
+<span>Preview account</span>
+</div>
+
+<div class="card">
+<p class="empty">
+Explore the proposed OLA CASH website design.
+No real financial activity takes place here.
+</p>
+</div>
 </div>
 
 <div class="section">
-<div class="section-title"><h2>Recent Activity</h2><span>Demo</span></div>
-<div class="card"><p class="empty">No sample activity to display.</p></div>
+<div class="section-title">
+<h2>Recent Activity</h2>
+<span>Demo</span>
+</div>
+
+<div class="card">
+<p class="empty">No sample activity to display.</p>
+</div>
 </div>
 
 <div class="section">
-<div class="section-title"><h2>Information</h2></div>
+<div class="section-title">
+<h2>Explore OLA CASH</h2>
+</div>
+
 <div class="links">
-<a href="about.html">About OLA CASH →</a>
+<a href="dashboard.html">My Dashboard →</a>
+<a href="about.html">About Us →</a>
 <a href="contact.html">Contact Us →</a>
 <a href="terms.html">Terms & Conditions →</a>
-<a href="index.html">Homepage →</a>
 </div>
 </div>
+
 </section>
 
 <section id="invest" class="page">
-<div class="section-title"><h2>Plan Catalogue</h2><span>Proposed plans</span></div>
-<div class="info">These are design examples only. No investment can be made through this website.</div>
+
+<div class="section-title">
+<h2>Plan Catalogue</h2>
+<span>Proposed plans</span>
+</div>
+
+<div class="info">
+These are design examples only. No investment can be made through this website.
+</div>
+
 <div id="plans"></div>
+
 </section>
 
 <section id="invite" class="page">
-<div class="section-title"><h2>Invite Room</h2><span>Preview</span></div>
+
+<div class="section-title">
+<h2>Invite Room</h2>
+<span>Preview</span>
+</div>
+
 <div class="card">
 <h3>Referral Programme</h3>
-<p class="empty">This section demonstrates a proposed referral interface. Referral links and rewards are not active.</p>
+<p class="empty">
+This section demonstrates a proposed referral interface.
+Referral links and rewards are not active.
+</p>
 </div>
+
 </section>
 
 <section id="wallet" class="page">
-<div class="section-title"><h2>Wallet Preview</h2><span>Demo only</span></div>
+
+<div class="section-title">
+<h2>Wallet Preview</h2>
+<span>Demo only</span>
+</div>
+
 <div class="card">
-<h3>Available balance</h3>
+<h3>Available Balance</h3>
 <div class="balance" style="color:#087ac5">₦0.00</div>
 <p class="empty">Sample balance only. No money is held here.</p>
 </div>
-<div class="section card">
-<h3>Wallet services</h3>
-<p class="empty">Deposit and withdrawal services are not available in this prototype.</p>
+
+<div class="section">
+<div class="card">
+<h3>Wallet Services</h3>
+<p class="empty">
+Deposit and withdrawal services are not available in this prototype.
+</p>
 </div>
+</div>
+
 </section>
 
 </main>
 
 <nav class="nav">
-<button class="active" onclick="showPage('home',this)"><strong>⌂</strong>Home</button>
-<button onclick="showPage('invest',this)"><strong>▣</strong>Plans</button>
-<button onclick="showPage('invite',this)"><strong>♧</strong>Invite</button>
-<button onclick="showPage('wallet',this)"><strong>◉</strong>Wallet</button>
+
+<button class="active" onclick="showPage('home',this)">
+<strong>⌂</strong>Home
+</button>
+
+<button onclick="showPage('invest',this)">
+<strong>▣</strong>Plans
+</button>
+
+<button onclick="showPage('invite',this)">
+<strong>♧</strong>Invite
+</button>
+
+<button onclick="showPage('wallet',this)">
+<strong>◉</strong>Wallet
+</button>
+
 </nav>
 
-<footer>© 2026 OLA CASH · Demo Preview</footer>
+<footer>
+© 2026 OLA CASH · Demo Preview
+</footer>
 
 <script>
-const amounts=["₦3,000","₦5,000","₦10,000","₦40,000","₦100,000"];
+
+const amounts=[
+"₦3,000",
+"₦5,000",
+"₦10,000",
+"₦40,000",
+"₦100,000"
+];
+
 const container=document.getElementById("plans");
 
 amounts.forEach((amount,index)=>{
+
 const div=document.createElement("div");
 div.className="plan";
+
 const title=document.createElement("h3");
 title.textContent="Plan "+(index+1);
+
 const amountText=document.createElement("p");
 amountText.textContent="Proposed amount: "+amount;
+
 const status=document.createElement("p");
 status.textContent="Status: Design preview only";
+
 div.append(title,amountText,status);
 container.appendChild(div);
+
 });
 
 function showPage(id,button){
-document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+
+document.querySelectorAll(".page").forEach(page=>{
+page.classList.remove("active");
+});
+
 document.getElementById(id).classList.add("active");
-document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));
-if(button)button.classList.add("active");
-window.scrollTo({top:0,behavior:"smooth"});
+
+document.querySelectorAll(".nav button").forEach(btn=>{
+btn.classList.remove("active");
+});
+
+if(button){
+button.classList.add("active");
 }
+
+window.scrollTo({top:0,behavior:"smooth"});
+
+}
+
 </script>
 
 </body>
