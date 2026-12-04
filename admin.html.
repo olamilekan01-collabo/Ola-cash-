@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OLA CASH Admin</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#f2f5fa;color:#17243a}
+header{background:#071d35;color:white;padding:22px}
+header h2{color:#42d5e9;margin:0}
+header p{font-size:13px;color:#c5d9e8}
+main{padding:18px;max-width:700px;margin:auto}
+h3{margin:22px 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:white;padding:19px;border-radius:13px;box-shadow:0 3px 12px #0000000a}
+.card small{color:#718096}
+.card h2{color:#08729a;margin:12px 0}
+.panel{background:white;padding:19px;border-radius:13px;margin-bottom:13px}
+.panel p{color:#718096;font-size:13px;line-height:1.7}
+button{background:#08729a;color:white;border:0;padding:12px;border-radius:8px;width:100%;margin-top:12px}
+.notice{background:#fff3d6;padding:15px;border-radius:10px;color:#72551d;font-size:12px;line-height:1.6;margin-top:15px}
+a{color:#08729a;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<h2>OLA CASH</h2>
+<p>Administration Dashboard</p>
+</header>
+
+<main>
+<h3>Dashboard Overview</h3>
+
+<div class="grid">
+<div class="card">
+<small>Demo Users</small>
+<h2>0</h2>
+</div>
+<div class="card">
+<small>Demo Investments</small>
+<h2>0</h2>
+</div>
+<div class="card">
+<small>Demo Referrals</small>
+<h2>0</h2>
+</div>
+<div class="card">
+<small>Demo Transactions</small>
+<h2>0</h2>
+</div>
+</div>
+
+<h3>Platform Management</h3>
+
+<div class="panel">
+<h3>Investment Plans</h3>
+<p>Preview and organise proposed investment plan information.</p>
+<button onclick="alert('Demo management only.')">View Plans</button>
+</div>
+
+<div class="panel">
+<h3>Referral Programme</h3>
+<p>Preview referral programme settings and demonstration statistics.</p>
+<button onclick="alert('Demo management only.')">View Referrals</button>
+</div>
+
+<div class="panel">
+<h3>Announcements</h3>
+<p>Prepare platform announcements for future publication.</p>
+<button onclick="alert('Announcement publishing is not connected.')">Create Announcement</button>
+</div>
+
+<div class="panel">
+<h3>Telegram Information</h3>
+<p>Official Telegram channel link will be added when available.</p>
+</div>
+
+<div class="notice">
+ADMIN DEMONSTRATION: This page uses sample information. It is not connected to real customers, accounts, payments or financial records. Secure administrator authentication is required before deployment.
+</div>
+
+<p style="text-align:center;margin-top:25px">
+<a href="index.html">← Return to OLA CASH</a>
+</p>
+</main>
+</body>
+</html>
