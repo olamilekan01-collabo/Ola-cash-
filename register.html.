@@ -2,55 +2,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Join OLA CASH</title>
-<style>
-*{box-sizing:border-box;font-family:Arial,sans-serif}
-body{margin:0;background:#071d35;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
-.container{background:white;width:100%;max-width:420px;padding:30px;border-radius:18px}
-.logo{text-align:center;color:#087caa;font-size:28px;font-weight:bold;margin-bottom:12px}
-h2{text-align:center;color:#17243a}
-.subtitle{text-align:center;color:#718096;font-size:14px;margin-bottom:25px}
-label{display:block;font-size:14px;font-weight:bold;margin-top:16px}
-input{width:100%;padding:14px;border:1px solid #d8e0e9;border-radius:8px;margin-top:7px}
-button{width:100%;padding:15px;background:#08729a;color:white;border:0;border-radius:8px;margin-top:23px;font-weight:bold}
-p{text-align:center;font-size:13px;color:#68788c}
-a{color:#08729a;text-decoration:none}
-.notice{background:#fff3d6;padding:12px;border-radius:8px;font-size:12px;line-height:1.5;color:#72551d;margin-top:18px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | OLA CASH</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #071b45, #0876d1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 430px;
+      background: white;
+      border-radius: 18px;
+      padding: 30px 24px;
+      box-shadow: 0 12px 35px rgba(0,0,0,.2);
+      text-align: center;
+    }
+
+    .logo {
+      color: #0876d1;
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #718096;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .notice {
+      background: #fff4d6;
+      color: #765000;
+      border: 1px solid #f3d78d;
+      border-radius: 10px;
+      padding: 13px;
+      font-size: 13px;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      color: #172b4d;
+      margin-bottom: 12px;
+      font-size: 23px;
+    }
+
+    .description {
+      color: #68778d;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .preview {
+      background: #f3f7fc;
+      border: 1px solid #e0e9f4;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+      margin-bottom: 22px;
+    }
+
+    .preview h3 {
+      color: #17345c;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .item {
+      display: flex;
+      gap: 10px;
+      color: #52627a;
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 11px 0;
+    }
+
+    .check {
+      color: #0876d1;
+      font-weight: bold;
+    }
+
+    .button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      background: #0876d1;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .button:hover {
+      background: #075eaa;
+    }
+
+    .links {
+      margin-top: 15px;
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    .links a {
+      color: #0876d1;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 25px;
+      color: #94a3b8;
+      font-size: 12px;
+    }
+  </style>
 </head>
 <body>
-<div class="container">
-<div class="logo">OLA CASH</div>
-<h2>Create an Account</h2>
-<div class="subtitle">Registration page preview</div>
 
-<form onsubmit="event.preventDefault();alert('Demo only. Account registration is not active.');">
-<label>Full Name</label>
-<input type="text" placeholder="Enter your full name" required>
+  <main class="container">
+    <div class="logo">OLA CASH</div>
+    <p class="subtitle">Your proposed digital platform</p>
 
-<label>Email Address</label>
-<input type="email" placeholder="Enter your email" required>
+    <div class="notice">
+      <strong>DEMO REGISTRATION PREVIEW</strong><br>
+      This is not a real registration system. Do not enter personal information or passwords.
+    </div>
 
-<label>Phone Number</label>
-<input type="tel" placeholder="Enter your phone number" required>
+    <h2>Create an Account</h2>
 
-<label>Password</label>
-<input type="password" placeholder="Create a password" required>
+    <p class="description">
+      This page demonstrates how the OLA CASH registration experience could look.
+      Account creation is not currently available.
+    </p>
 
-<label>Confirm Password</label>
-<input type="password" placeholder="Confirm your password" required>
+    <div class="preview">
+      <h3>Registration Preview</h3>
 
-<button type="submit">Create Account</button>
-</form>
+      <div class="item">
+        <span class="check">✓</span>
+        <span>A simple account registration experience</span>
+      </div>
 
-<div class="notice">
-DEMO PAGE: This form does not collect or save personal information. Secure account registration is not yet connected.
-</div>
+      <div class="item">
+        <span class="check">✓</span>
+        <span>A personal dashboard concept</span>
+      </div>
 
-<p>Already have an account? <a href="login.html">Login</a></p>
-<p><a href="index.html">Back to Home</a></p>
-</div>
+      <div class="item">
+        <span class="check">✓</span>
+        <span>Account features shown for demonstration only</span>
+      </div>
+    </div>
+
+    <a href="dashboard.html" class="button">View Demo Dashboard</a>
+
+    <div class="links">
+      <a href="login.html">View Login Preview</a><br>
+      <a href="index.html">Back to Homepage</a>
+    </div>
+
+    <footer>
+      © 2026 OLA CASH · Registration Demo
+    </footer>
+  </main>
+
 </body>
 </html>
