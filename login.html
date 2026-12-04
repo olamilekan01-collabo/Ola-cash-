@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OLA CASH Login</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#071d35;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.container{background:white;width:100%;max-width:420px;padding:30px;border-radius:18px}
+.logo{text-align:center;color:#087caa;font-size:28px;font-weight:bold}
+h2{text-align:center;color:#17243a;margin-top:25px}
+p{text-align:center;color:#718096;font-size:14px}
+label{display:block;margin-top:20px;font-weight:bold;font-size:14px}
+input{width:100%;padding:15px;border:1px solid #d8e0e9;border-radius:8px;margin-top:8px}
+button{width:100%;padding:15px;background:#08729a;color:white;border:0;border-radius:8px;margin-top:25px;font-weight:bold}
+a{color:#08729a;text-decoration:none}
+.notice{background:#fff3d6;padding:12px;border-radius:8px;font-size:12px;line-height:1.5;color:#72551d;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="logo">OLA CASH</div>
+<h2>Welcome Back</h2>
+<p>Login page preview</p>
+
+<form onsubmit="event.preventDefault();alert('Demo only. Login is not active yet.');">
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter your password" required>
+
+<button type="submit">Login</button>
+</form>
+
+<div class="notice">
+DEMO PAGE: Secure authentication has not yet been connected. Do not enter real passwords.
+</div>
+
+<p style="margin-top:25px">Don't have an account? <a href="register.html">Register</a></p>
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</body>
+</html>
