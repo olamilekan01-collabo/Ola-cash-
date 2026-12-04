@@ -3,191 +3,471 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OLA CASH Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OLA CASH | Financial Platform</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#f2f5fa;color:#17243a;padding-bottom:85px}
-header{background:#071d35;color:white;padding:20px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:25px;font-weight:bold;color:#42d5e9}
-header button{background:none;border:0;color:white;font-size:24px}
-main{padding:18px;max-width:650px;margin:auto}
-.page{display:none}
-.page.active{display:block}
-.welcome{background:linear-gradient(140deg,#071d35,#08729a);color:white;padding:25px;border-radius:18px;margin-bottom:18px}
-.welcome h2{font-size:25px;margin-bottom:10px}
-.welcome p{color:#d1e8f5;font-size:14px}
-.balance{background:#174461;padding:20px;border-radius:14px;margin-top:20px}
-.balance small{color:#c8e6f2}
-.balance h1{font-size:32px;margin:12px 0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:20px}
-.card{background:white;border-radius:15px;padding:19px;box-shadow:0 3px 12px #0000000a}
-.card h3{color:#08729a;margin-bottom:10px}
-.card p{font-size:13px;color:#68788c;line-height:1.6}
-.section-title{font-size:20px;margin:23px 0 14px}
-.notice{background:#fff3d6;color:#72551d;padding:15px;border-radius:10px;font-size:13px;line-height:1.6;margin-bottom:15px}
-.plan{background:white;padding:20px;border-radius:14px;margin-bottom:14px;border:1px solid #e3eaf2}
-.plan h3{color:#08729a;margin-bottom:10px}
-.plan p{margin:8px 0;color:#5f7085}
-.plan button,.action{background:#08729a;color:white;border:0;border-radius:8px;padding:12px;width:100%;margin-top:12px;font-weight:bold}
-input,select{width:100%;padding:14px;margin:10px 0;border:1px solid #d5dfe9;border-radius:9px;background:white}
-.history{background:white;padding:17px;border-radius:12px;margin-bottom:10px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#071d35;display:flex;justify-content:space-around;padding:13px 4px;z-index:10}
-nav button{background:none;border:0;color:#a9c2d5;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:5px}
-nav button span{font-size:21px}
-nav button.active{color:#42d5e9}
-.telegram{display:block;text-align:center;background:#168bc5;color:white;padding:15px;border-radius:10px;text-decoration:none;margin-top:15px}
-footer{text-align:center;color:#8090a3;font-size:12px;padding:25px}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f2f5fa;
+  color:#17243a;
+  padding-bottom:85px;
+}
+
+header{
+  background:#071d35;
+  padding:19px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:bold;
+  color:#42d5e9;
+}
+
+.header-links{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.header-links a{
+  text-decoration:none;
+  color:white;
+  font-size:13px;
+}
+
+.register-btn{
+  background:#42d5e9;
+  color:#071d35!important;
+  padding:10px;
+  border-radius:7px;
+  font-weight:bold;
+}
+
+main{
+  max-width:650px;
+  margin:auto;
+  padding:18px;
+}
+
+.page{
+  display:none;
+}
+
+.page.active{
+  display:block;
+}
+
+.welcome{
+  background:linear-gradient(140deg,#071d35,#08729a);
+  color:white;
+  padding:24px;
+  border-radius:17px;
+  margin-bottom:18px;
+}
+
+.welcome h2{
+  font-size:24px;
+  margin-bottom:8px;
+}
+
+.welcome p{
+  color:#d1e8f5;
+  font-size:13px;
+}
+
+.balance{
+  background:#174461;
+  padding:20px;
+  border-radius:13px;
+  margin-top:20px;
+}
+
+.balance small{
+  color:#c8e6f2;
+}
+
+.balance h1{
+  font-size:32px;
+  margin:12px 0;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+  margin-bottom:20px;
+}
+
+.card{
+  background:white;
+  padding:19px;
+  border-radius:14px;
+  box-shadow:0 3px 12px #0000000a;
+  margin-bottom:14px;
+}
+
+.card h3{
+  color:#08729a;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#68788c;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.section-title{
+  font-size:20px;
+  margin:23px 0 15px;
+}
+
+.notice{
+  background:#fff3d6;
+  color:#72551d;
+  padding:15px;
+  border-radius:10px;
+  font-size:12px;
+  line-height:1.7;
+  margin:15px 0;
+}
+
+.plan{
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  margin-bottom:14px;
+  border:1px solid #e3eaf2;
+}
+
+.plan h3{
+  color:#08729a;
+  margin-bottom:10px;
+}
+
+.plan p{
+  margin:8px 0;
+  color:#68788c;
+  font-size:14px;
+}
+
+.action{
+  background:#08729a;
+  color:white;
+  border:0;
+  border-radius:8px;
+  padding:13px;
+  width:100%;
+  margin-top:12px;
+  font-weight:bold;
+}
+
+input,select{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border:1px solid #d5dfe9;
+  border-radius:9px;
+  background:white;
+}
+
+.telegram{
+  display:block;
+  text-align:center;
+  background:#168bc5;
+  color:white;
+  padding:15px;
+  border-radius:10px;
+  text-decoration:none;
+  margin-top:15px;
+}
+
+.history{
+  background:white;
+  padding:17px;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#071d35;
+  display:flex;
+  justify-content:space-around;
+  padding:12px 3px;
+  z-index:10;
+}
+
+nav button{
+  background:none;
+  border:0;
+  color:#a9c2d5;
+  font-size:11px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:5px;
+}
+
+nav button span{
+  font-size:22px;
+}
+
+nav button.active{
+  color:#42d5e9;
+}
+
+footer{
+  text-align:center;
+  color:#8090a3;
+  font-size:12px;
+  padding:25px;
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">OLA CASH</div>
-<button onclick="alert('Notifications will appear here.')">♧</button>
+  <div class="logo">OLA CASH</div>
+
+  <div class="header-links">
+    <a href="login.html">Login</a>
+    <a href="register.html" class="register-btn">Register</a>
+  </div>
 </header>
 
 <main>
 
-<!-- HOME -->
+<!-- HOME PAGE -->
+
 <section class="page active" id="home">
+
 <div class="welcome">
-<h2>Welcome to OLA CASH</h2>
-<p>Your financial account overview</p>
-<div class="balance">
-<small>Available balance</small>
-<h1>₦0.00</h1>
-<small>Demonstration balance</small>
-</div>
+  <h2>Welcome to OLA CASH</h2>
+  <p>Your financial account overview</p>
+
+  <div class="balance">
+    <small>Available balance</small>
+    <h1>₦0.00</h1>
+    <small>Demonstration balance</small>
+  </div>
 </div>
 
 <div class="grid">
-<div class="card">
-<h3>₦0.00</h3>
-<p>Total deposits</p>
-</div>
-<div class="card">
-<h3>₦0.00</h3>
-<p>Total withdrawals</p>
-</div>
+
+  <div class="card">
+    <h3>₦0.00</h3>
+    <p>Total deposits</p>
+  </div>
+
+  <div class="card">
+    <h3>₦0.00</h3>
+    <p>Total withdrawals</p>
+  </div>
+
+  <div class="card">
+    <h3>0</h3>
+    <p>Investment records</p>
+  </div>
+
+  <div class="card">
+    <h3>0</h3>
+    <p>Referrals</p>
+  </div>
+
 </div>
 
 <h3 class="section-title">Recent Activity</h3>
+
 <div class="history">
-<p>No transactions yet.</p>
+  <p>No transactions available.</p>
 </div>
 
 <div class="notice">
-This is a demonstration account. No real money or investment returns are processed.
+  DEMONSTRATION VERSION: No real deposits, withdrawals or investment earnings are processed.
 </div>
 
-<a href="#" class="telegram" onclick="alert('Official Telegram link will be added later.');return false">✈ Follow OLA CASH on Telegram</a>
+<a href="#" class="telegram"
+onclick="alert('Official Telegram link will be added here.')">
+✈ Follow OLA CASH on Telegram
+</a>
+
 </section>
 
-<!-- INVESTMENT -->
+
+<!-- INVESTMENT PAGE -->
+
 <section class="page" id="investment">
+
 <h2 class="section-title">Investment Plans</h2>
-<div class="notice">Proposed plans for demonstration only. No investments or payments can currently be made.</div>
 
-<div class="plan">
-<h3>Starter Plan</h3>
-<p>Proposed amount: ₦3,000</p>
-<button onclick="alert('Investment activation is unavailable in this prototype.')">View Details</button>
+<div class="notice">
+  Proposed plan catalogue for demonstration. No investment payments or returns are currently available.
 </div>
 
 <div class="plan">
-<h3>Basic Plan</h3>
-<p>Proposed amount: ₦5,000</p>
-<button onclick="alert('Investment activation is unavailable in this prototype.')">View Details</button>
+  <h3>Starter Plan</h3>
+  <p>Proposed amount: ₦3,000</p>
+  <button class="action" onclick="alert('Investment activation is unavailable.')">View Details</button>
 </div>
 
 <div class="plan">
-<h3>Standard Plan</h3>
-<p>Proposed amount: ₦10,000</p>
-<button onclick="alert('Investment activation is unavailable in this prototype.')">View Details</button>
+  <h3>Basic Plan</h3>
+  <p>Proposed amount: ₦5,000</p>
+  <button class="action" onclick="alert('Investment activation is unavailable.')">View Details</button>
 </div>
 
 <div class="plan">
-<h3>Premium Plan</h3>
-<p>Proposed amount: ₦40,000</p>
-<button onclick="alert('Investment activation is unavailable in this prototype.')">View Details</button>
+  <h3>Standard Plan</h3>
+  <p>Proposed amount: ₦10,000</p>
+  <button class="action" onclick="alert('Investment activation is unavailable.')">View Details</button>
 </div>
 
 <div class="plan">
-<h3>VIP Plan</h3>
-<p>Proposed amount: ₦100,000</p>
-<button onclick="alert('Investment activation is unavailable in this prototype.')">View Details</button>
+  <h3>Premium Plan</h3>
+  <p>Proposed amount: ₦40,000</p>
+  <button class="action" onclick="alert('Investment activation is unavailable.')">View Details</button>
 </div>
+
+<div class="plan">
+  <h3>VIP Plan</h3>
+  <p>Proposed amount: ₦100,000</p>
+  <button class="action" onclick="alert('Investment activation is unavailable.')">View Details</button>
+</div>
+
 </section>
+
 
 <!-- INVITE ROOM -->
+
 <section class="page" id="invite">
+
 <h2 class="section-title">Invite Room</h2>
+
 <div class="card">
-<h3>Invite Friends</h3>
-<p>Your personal referral link will appear here after account registration is implemented.</p>
-<input type="text" placeholder="Referral link unavailable" disabled>
-<button class="action" onclick="alert('Referral links are not active yet.')">Copy Invite Link</button>
+  <h3>Invite Friends</h3>
+  <p>Your personal referral link will appear here when a secure account system is available.</p>
+
+  <input type="text" placeholder="Referral link unavailable" disabled>
+
+  <button class="action" onclick="alert('Referral system is not active.')">
+    Copy Invite Link
+  </button>
 </div>
+
 <div class="notice">
-Referral reward proposal: ₦600 per eligible referral, subject to verified business arrangements and published terms. No referral rewards are currently payable.
+  Proposed referral reward: ₦600 per eligible referral. No rewards are currently payable. Official terms and funding arrangements must be established before launch.
 </div>
+
 <div class="card">
-<h3>Referral Statistics</h3>
-<p>Total invited: 0</p>
-<p>Eligible referrals: 0</p>
+  <h3>Referral Statistics</h3>
+  <p>Total invited: 0</p>
+  <p>Eligible referrals: 0</p>
 </div>
+
 </section>
 
-<!-- WALLET -->
+
+<!-- WALLET PAGE -->
+
 <section class="page" id="wallet">
+
 <h2 class="section-title">My Wallet</h2>
 
 <div class="welcome">
-<p>Demonstration balance</p>
-<h1>₦0.00</h1>
+  <p>Demonstration balance</p>
+  <h1 style="margin-top:12px">₦0.00</h1>
 </div>
 
 <div class="card">
-<h3>Bank Account Details</h3>
-<p>Bank details will be available when secure account services are implemented.</p>
-<input placeholder="Account holder name" disabled>
-<input placeholder="Account number" disabled>
-<select disabled>
-<option>Select bank</option>
-</select>
+
+  <h3>Bank Account Details</h3>
+
+  <p>Bank account services are not connected yet.</p>
+
+  <input placeholder="Account holder name" disabled>
+
+  <input placeholder="Account number" disabled>
+
+  <select disabled>
+    <option>Select bank</option>
+  </select>
+
 </div>
 
-<div class="card" style="margin-top:15px">
-<h3>Transaction History</h3>
-<p>No transactions available.</p>
+<div class="card">
+  <h3>Transaction History</h3>
+  <p>No transactions available.</p>
 </div>
 
-<div class="notice" style="margin-top:15px">
-Real deposits and withdrawals are disabled in this prototype.
+<div class="notice">
+  Real deposits and withdrawals are disabled in this prototype.
 </div>
+
 </section>
 
 </main>
 
 <nav>
-<button class="active" onclick="showPage('home',this)"><span>⌂</span>Home</button>
-<button onclick="showPage('investment',this)"><span>▥</span>Invest</button>
-<button onclick="showPage('invite',this)"><span>♧</span>Invite</button>
-<button onclick="showPage('wallet',this)"><span>▣</span>Wallet</button>
+
+<button class="active" onclick="showPage('home',this)">
+<span>⌂</span>Home
+</button>
+
+<button onclick="showPage('investment',this)">
+<span>▥</span>Invest
+</button>
+
+<button onclick="showPage('invite',this)">
+<span>♧</span>Invite
+</button>
+
+<button onclick="showPage('wallet',this)">
+<span>▣</span>Wallet
+</button>
+
 </nav>
 
-<footer>© 2026 OLA CASH</footer>
+<footer>
+© 2026 OLA CASH. All rights reserved.
+</footer>
 
 <script>
 function showPage(id,button){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+
+document.querySelectorAll('.page').forEach(page=>{
+  page.classList.remove('active');
+});
+
 document.getElementById(id).classList.add('active');
-document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+
+document.querySelectorAll('nav button').forEach(btn=>{
+  btn.classList.remove('active');
+});
+
 button.classList.add('active');
+
 window.scrollTo(0,0);
+
 }
 </script>
 
 </body>
-</html>
+  </html>
+  CC
