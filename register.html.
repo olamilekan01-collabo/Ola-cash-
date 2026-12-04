@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join OLA CASH</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#071d35;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.container{background:white;width:100%;max-width:420px;padding:30px;border-radius:18px}
+.logo{text-align:center;color:#087caa;font-size:28px;font-weight:bold;margin-bottom:12px}
+h2{text-align:center;color:#17243a}
+.subtitle{text-align:center;color:#718096;font-size:14px;margin-bottom:25px}
+label{display:block;font-size:14px;font-weight:bold;margin-top:16px}
+input{width:100%;padding:14px;border:1px solid #d8e0e9;border-radius:8px;margin-top:7px}
+button{width:100%;padding:15px;background:#08729a;color:white;border:0;border-radius:8px;margin-top:23px;font-weight:bold}
+p{text-align:center;font-size:13px;color:#68788c}
+a{color:#08729a;text-decoration:none}
+.notice{background:#fff3d6;padding:12px;border-radius:8px;font-size:12px;line-height:1.5;color:#72551d;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="logo">OLA CASH</div>
+<h2>Create an Account</h2>
+<div class="subtitle">Registration page preview</div>
+
+<form onsubmit="event.preventDefault();alert('Demo only. Account registration is not active.');">
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter your phone number" required>
+
+<label>Password</label>
+<input type="password" placeholder="Create a password" required>
+
+<label>Confirm Password</label>
+<input type="password" placeholder="Confirm your password" required>
+
+<button type="submit">Create Account</button>
+</form>
+
+<div class="notice">
+DEMO PAGE: This form does not collect or save personal information. Secure account registration is not yet connected.
+</div>
+
+<p>Already have an account? <a href="login.html">Login</a></p>
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</body>
+</html>
